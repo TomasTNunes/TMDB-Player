@@ -28,7 +28,7 @@ const serverUrlResolvers = {
     2: (p) => p.type === 'movie' ? `https://www.vidy.st/movie/${p.id}?autoplay=true` : `https://www.vidy.st/tv/${p.id}/${p.season}/${p.episode}?autoplay=true&episodeSelector=true&nextEpisode=true`, // Bard
     3: (p) => p.type === 'movie' ? `https://vidsrc.sh/embed/movie?tmdb=${p.id}&autoplay=1` : `https://vidsrc.sh/embed/tv?tmdb=${p.id}&season=${p.season}&episode=${p.episode}&autoplay=1&autonext=1`, // Xayah
     4: (p) => p.type === 'movie' ? `https://cinesrc.st/embed/movie/${p.id}?autoplay=true&prioritize=true&lastserver=nebula` : `https://cinesrc.st/embed/tv/${p.id}?s=${p.season}&e=${p.episode}&autoplay=true&autonext=true&prioritize=true&lastserver=nebula`, // Ekko
-    5: (p) => p.type === 'movie' ? `https://vidfast.vc/movie/${p.id}?autoPlay=true` : `https://vidfast.vc/tv/${p.id}/${p.season}/${p.episode}?autoPlay=true`, // Naafiri
+    5: (p) => p.type === 'movie' ? `https://player.vidfast.vc/movie/${p.id}?autoPlay=true` : `https://player.vidfast.vc/tv/${p.id}/${p.season}/${p.episode}?autoPlay=true`, // Naafiri
     // Ryze has no autoplay parameter on purpose: there it also forces the player to mute.
     // Without it, the video still starts by itself, with sound, when the browser allows that.
     6: (p) => p.type === 'movie' ? `https://vidlink.pro/movie/${p.id}?title=true&poster=true&nextbutton=true&player=jw` : `https://vidlink.pro/tv/${p.id}/${p.season}/${p.episode}?title=true&poster=true&nextbutton=true&player=jw` // Ryze
